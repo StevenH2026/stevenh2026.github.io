@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Siedler180 · Weiterleitung</title>
+  <script>
+    // GitHub Pages unterscheidet Groß- und Kleinschreibung im Pfad.
+    // Wer /siedler180/ (oder eine andere Schreibweise) tippt, landet hier und wird zur App geleitet.
+    (function () {
+      var pfad = location.pathname;
+      var treffer = pfad.match(/^\/siedler180(\/.*)?$/i);
+      if (treffer && pfad.indexOf('/Siedler180') !== 0) {
+        location.replace('/Siedler180' + (treffer[1] || '/') + location.search + location.hash);
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Seite nicht gefunden. Zur App: <a href="/Siedler180/">Siedler180</a></p>
+</body>
+</html>
